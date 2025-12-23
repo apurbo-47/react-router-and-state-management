@@ -20,8 +20,9 @@ const ResultChart = () => {
       <LineChart width={700} height={300} data={resultData}>
         <XAxis dataKey={"name"}></XAxis>
         <YAxis></YAxis>
-        <Line dataKey="math"></Line>
+        <Line dataKey="math" stroke="blue"></Line>
         <Line dataKey={"chemistry"} stroke="red"></Line>
+        <Line dataKey={"physics"} stroke="yellow"></Line>
       </LineChart>
     </div>
   );
