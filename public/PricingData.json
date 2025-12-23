@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": "$29.99/month",
+    "duration": "per month",
+    "description": "Ideal for beginners and casual workouts",
+    "features": [
+      "Access to gym equipment",
+      "Locker room & shower access",
+      "Standard gym hours",
+      "Free fitness assessment"
+    ],
+    "isPopular": false
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": "$49.99/month",
+    "duration": "per month",
+    "description": "Best choice for regular gym members",
+    "features": [
+      "All Basic features",
+      "Unlimited gym access",
+      "Group fitness classes",
+      "Personalized workout plan",
+      "Monthly progress tracking",
+      "Free body composition analysis"
+    ],
+    "isPopular": true
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": "$99.99/month",
+    "duration": "per month",
+    "description": "Advanced training with exclusive benefits",
+    "features": [
+      "All Standard features",
+      "24/7 gym access",
+      "Personal trainer (4 sessions/month)",
+      "Customized nutrition plan",
+      "Sauna & steam room access",
+      "Recovery & stretching zone",
+      "Priority customer support",
+      "Guest passes (2 per month)"
+    ],
+    "isPopular": false
+  }
+]
